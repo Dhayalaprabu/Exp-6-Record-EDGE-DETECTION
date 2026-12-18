@@ -1,5 +1,9 @@
 # edge-detection-opencv
 
+**Submitted by Dhayalaprabu.S · 212224230065**
+
+Source notebook and materials from [Harisha1708/Edge-detection-opencv](https://github.com/Harisha1708/Edge-detection-opencv).
+
 ## Aim
 
 To perform edge detection using Sobel, Roberts, Prewitt, Laplacian, and Canny edge detectors.
